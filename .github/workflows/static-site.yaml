@@ -1,5 +1,4 @@
 name: CI/CD for Static Site with GitHub Pages
-
 on:
   push:
     branches: [ main ]
@@ -56,7 +55,6 @@ jobs:
         with:
           name: site-preview
           path: site-preview.zip
-
   stage-5-deploy:
     name: 5️⃣ Deploy to GitHub Pages
     runs-on: ubuntu-latest
